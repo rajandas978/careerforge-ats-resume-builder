@@ -47,7 +47,7 @@ export default function ResumeBuilder() {
     <header className="border-b bg-white">
       <div className="mx-auto flex max-w-7xl items-center justify-between px-5 py-4">
         <div><p className="text-xs font-bold uppercase tracking-[.22em] text-blue-700">Lumindata IT Solution</p><h1 className="text-xl font-bold text-slate-900">ATS Resume Builder</h1></div>
-        <button onClick={() => window.print()} className="rounded-lg bg-blue-700 px-4 py-2 text-sm font-semibold text-white hover:bg-blue-800">Export / Save PDF</button>
+        <div className="flex items-center gap-2"><a href="/templates/ats-resume-template.html" download className="rounded-lg border border-slate-300 px-3 py-2 text-sm font-semibold text-slate-700 hover:bg-slate-50">Download blank template</a><button onClick={() => window.print()} className="rounded-lg bg-blue-700 px-4 py-2 text-sm font-semibold text-white hover:bg-blue-800">Export / Save PDF</button></div>
       </div>
     </header>
 
